@@ -1,27 +1,24 @@
-# Checkpoint 1 · Data Governance Charter · Nhóm …
+# Checkpoint 1 · Data Governance Charter · Bài cá nhân
 
-> Phiếu tự kiểm trước khi nộp Checkpoint 1 (20% điểm khóa học). Mỗi dòng: đường dẫn tới bằng chứng trong fork của nhóm
-> (fork Ngày 2, 3, 4 hoặc 5) và một câu nhóm tự đánh giá. Không còn ô "…" trước khi chạy `python3 -m labkit --checkpoint-1`.
+## Bằng chứng và tự đánh giá
 
-| Phần | Bằng chứng (đường dẫn) | Nhóm tự đánh giá (một câu) |
+| Phần | Bằng chứng | Tự đánh giá |
 |---|---|---|
-| Vai trò và RACI (Ngày 2) | … | … |
-| Glossary và catalog (Ngày 3) | … | … |
-| Quy tắc chất lượng, SLA, lineage cột (Ngày 4) | … | … |
-| Phân loại trường (Ngày 5) | ngay-05/phan-loai-truong.csv | … |
-| Ma trận truy cập (Ngày 5) | ngay-05/ma-tran-truy-cap.csv | … |
-| Lịch lưu giữ (Ngày 5) | ngay-05/lich-luu-giu.csv | … |
+| Vai trò và RACI Ngày 2 | `capstone/bang-chung-ngay-2-4/ngay-02/lab-hoi-dong.md` | Có RACI 5 quyết định, mỗi dòng một A; nguồn là bài nhóm 7 có cá nhân tham gia. |
+| Glossary và catalog Ngày 3 | `capstone/bang-chung-ngay-2-4/ngay-03/thuat-ngu.md`; `capstone/bang-chung-ngay-2-4/ngay-03/catalog.md`; `capstone/bang-chung-ngay-2-4/ngay-03/lineage.md`; `capstone/bang-chung-ngay-2-4/ngay-03/hop-dong-chuyen-di.md` | Đây là bài Ngày 3 của tôi trong nhóm ABCXYZ: TEAM.md ghi phần glossary và hợp đồng do PhiHoangNamRaymond phụ trách; catalog hiện có owner nháp 11/11 và nhãn dữ liệu cá nhân 11/11 nhưng mô tả đã duyệt 0/11. |
+| Quy tắc, SLA, lineage Ngày 4 | `capstone/bang-chung-ngay-2-4/ngay-04/quy-tac-cde.md`; `capstone/bang-chung-ngay-2-4/ngay-04/sla.csv`; `capstone/bang-chung-ngay-2-4/ngay-04/lineage-cot.md` | Có quy tắc và lineage, SLA còn là đề xuất chưa duyệt. |
+| Phân loại Ngày 5 | `ngay-05/phan-loai-truong.csv` | Đủ 20 trường; owner giá cước đã đồng bộ Ngày 2/4. |
+| Ma trận Ngày 5 | `ngay-05/ma-tran-truy-cap.csv` | Đủ 4 vai trò × 4 lớp; Y07 được cấp cho đúng hai trường Hạn chế với ticket, trong ca và mục đích duyệt hồ sơ. |
+| Lưu giữ Ngày 5 | `ngay-05/lich-luu-giu.csv` | Đủ 10 tập; thời hạn giả định còn cần Pháp chế xác nhận. |
 
 ## Soát chéo owner
 
-Cùng một CDE phải có cùng owner ở mọi nơi. Ghi owner nhóm dùng cho ba CDE ở từng file.
-
-| CDE | RACI (Ngày 2) | Catalog (Ngày 3) | owners.md (Ngày 4) | phan-loai-truong.csv (Ngày 5) | Khớp? |
+| CDE | RACI Ngày 2 | Catalog Ngày 3 | owners.md Ngày 4 | Phân loại Ngày 5 | Khớp? |
 |---|---|---|---|---|---|
-| gia_cuoc_vnd | … | … | … | … | … |
-| trang_thai | … | … | … | … | … |
-| tai_xe_id / hồ sơ tài xế | … | … | … | … | … |
+| gia_cuoc_vnd | Trưởng khối Vận hành | Trưởng khối Vận hành (owner bảng chuyen_di, nháp) | Trưởng khối Vận hành | Trưởng khối Vận hành | Khớp; chờ owner duyệt catalog. |
+| trang_thai | Trưởng khối Vận hành theo owner bảng chuyến đi | Trưởng khối Vận hành (nháp) | Trưởng khối Vận hành | Không thuộc danh mục 20 trường Ngày 5 | Khớp các nguồn áp dụng; chờ duyệt catalog. |
+| tai_xe_id / hồ sơ tài xế | Trưởng khối Vận hành theo owner bảng chuyến đi | Trưởng khối Vận hành (chuyen_di và tai_xe_ho_so, nháp) | Trưởng khối Vận hành | Hồ sơ tài xế: Trưởng khối Vận hành; tài khoản ngân hàng có owner Tài chính riêng | Khớp cho hồ sơ; tài khoản ngân hàng là CDE thanh toán riêng. |
 
-## Điểm yếu nhất nhóm tự thấy
+## Điểm yếu nhất
 
-…
+Catalog Ngày 3 trong bài nhóm của tôi còn trống owner và mô tả đã duyệt. Cần hoàn thiện 11 dòng, có steward và owner duyệt, sau đó soát lại toàn bộ CDE. Ma trận Ngày 5 đã giới hạn quyền Hạn chế theo trường; còn cần kiểm soát phạm vi từng tài xế trong hệ thống vận hành.

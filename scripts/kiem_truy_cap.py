@@ -55,6 +55,10 @@ def main():
             if quyen not in THU_TU:
                 ket.append((t, lop, "KHONG", f"quyền '{quyen}' không hợp lệ"))
                 continue
+            allowed = [f.strip() for f in (q.get("truong_cho_phep") or "").split(";") if f.strip()]
+            if allowed and t not in allowed:
+                ket.append((t, lop, "KHONG", "trường không nằm trong danh sách cho phép"))
+                continue
             dk = [d.strip() for d in (q.get("dieu_kien") or "").split(";") if d.strip()]
             thieu = [d for d in dk if (d == "co_ticket" and y["co_ticket"] != "co") or (d == "trong_ca" and y["thoi_diem"] != "trong_ca")]
             md = [m.strip() for m in (q.get("muc_dich_duoc_phep") or "").split(";") if m.strip()]
