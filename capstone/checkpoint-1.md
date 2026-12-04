@@ -21,4 +21,4 @@
 
 ## Điểm yếu nhất
 
-Catalog Ngày 3 trong bài nhóm của tôi còn trống owner và mô tả đã duyệt. Cần hoàn thiện 11 dòng, có steward và owner duyệt, sau đó soát lại toàn bộ CDE. Ma trận Ngày 5 đã giới hạn quyền Hạn chế theo trường; còn cần kiểm soát phạm vi từng tài xế trong hệ thống vận hành.
+Catalog Ngày 3 trong bài nhóm của tôi đã có owner nháp 11/11 nhưng mô tả đã duyệt vẫn 0/11. Steward cần đối chiếu 11 dòng với nguồn, owner nghiệp vụ duyệt và lưu bằng chứng trước khi tính độ phủ; sau đó soát lại toàn bộ CDE. Ma trận Ngày 5 đã giới hạn quyền Hạn chế theo trường; còn cần kiểm soát phạm vi từng tài xế trong hệ thống vận hành.

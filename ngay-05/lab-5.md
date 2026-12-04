@@ -57,7 +57,7 @@ Chạy `kiem_luu_giu.py` với ngày mô phỏng 2026-12-03:
 | LUU_TRU_LANH | 0 |
 | GIỮ PHÁP LÝ | 1.989.000 |
 
-`du_lieu_gsht` có sàn 12 tháng và `hinh_anh_lai_xe` có sàn 3 tháng theo Điều 12 Thông tư 71/2024/TT-BCA đối với đơn vị cung cấp dịch vụ. `chuyen_di` hiện đặt 36 tháng theo chính sách giả định; chưa xác nhận được điều khoản pháp lý áp dụng cho dữ liệu hợp đồng vận tải CaseCo. `diem_gps_tho` là GPS từ ứng dụng tài xế, không phải dữ liệu của thiết bị GSHT nêu trên. Chứng từ thanh toán dùng ghi sổ đặt 120 tháng theo Điều 13 Nghị định 174/2016/NĐ-CP.
+`du_lieu_gsht` có sàn 12 tháng và `hinh_anh_lai_xe` có sàn 3 tháng theo Điều 12 Thông tư 71/2024/TT-BCA đối với đơn vị cung cấp dịch vụ; Điều 11 cũng đặt các mức này cho đơn vị kinh doanh vận tải thuộc phạm vi điều chỉnh. `chuyen_di` hiện đặt 36 tháng; khoản 6 Điều 7 Nghị định 158/2024/NĐ-CP yêu cầu đơn vị kinh doanh vận tải hành khách theo hợp đồng lưu hợp đồng vận chuyển kèm danh sách hành khách tối thiểu 3 năm, nhưng chưa xác nhận CaseCo và `chuyen_di` thuộc đúng phạm vi này. `diem_gps_tho` là GPS từ ứng dụng tài xế, không phải dữ liệu của thiết bị GSHT nêu trên. Chứng từ thanh toán dùng ghi sổ đặt 120 tháng theo Điều 13 Nghị định 174/2016/NĐ-CP.
 
 Câu hỏi cần gửi Pháp chế: Với mô hình đặt xe giả lập này, dữ liệu `chuyen_di` phải lưu theo văn bản, điều khoản và mốc bắt đầu nào; thời hạn 36 tháng có đủ không? Cũng cần xác nhận thời hạn chính sách của ảnh CCCD, ảnh khuôn mặt, chat, ghi âm, GPS app và log đăng nhập. Script tính từ cuối năm tạo dữ liệu; thực tế cần kiểm tra mốc tính theo từng nghĩa vụ.
 
